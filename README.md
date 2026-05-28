@@ -228,23 +228,6 @@ Toda atualização enviada para a branch principal é automaticamente publicada 
 
 O objetivo deste sistema é fornecer uma solução moderna e eficiente para gerenciamento de salas corporativas, proporcionando melhor controle organizacional e otimização do uso de ambientes internos.
 
----
-
-# 👩‍💻 Desenvolvedora
-
-Desenvolvido por Fernanda Ribeiro.
-
-### 🔗 GitHub
-https://github.com/fernandaosribeiro1
-
----
-
-# 📄 Licença
-
-Este projeto está sob a licença MIT.
-
----
-
 # 🚀 Considerações Finais
 
 O Sistema de Gestão de Salas foi desenvolvido seguindo padrões modernos de desenvolvimento web, priorizando performance, escalabilidade, segurança e experiência do usuário.
