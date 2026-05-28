@@ -12,7 +12,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <div className="flex items-center gap-2 font-semibold text-sm tracking-wide">
           <CalendarDays className="w-5 h-5" />
           <span>Reserva de Salas</span>
-          <span className="opacity-60 font-normal">— Kinea</span>
+          <span className="opacity-60 font-normal">— TESTE </span>
         </div>
         <nav className="ml-8 flex items-center gap-1">
           <NavItem to="/" label="Salas" icon={<LayoutGrid className="w-4 h-4" />} active={location.pathname === "/"} />

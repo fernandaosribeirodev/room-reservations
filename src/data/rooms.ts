@@ -177,18 +177,18 @@ export const BUILDING_ADMIN_EMAIL = "diego.muller@plazajk.com.br";
 
 export const SUPPORT_CONTACTS = {
   reception4: [
-    { name: "Brenda Lima", schedule: "8h30 às 14h30 (exceto às quartas-feiras)" },
-    { name: "Beatriz Lucena", schedule: "13h às 19h (exceto às quintas-feiras)" },
+    { name: "Secretaria", schedule: "8h30 às 14h30 (exceto às quartas-feiras)" },
+    { name: "Secretaria ", schedule: "13h às 19h (exceto às quintas-feiras)" },
   ],
   reception2: [
-    { name: "Fernanda Ribeiro", schedule: "10h às 16h30 (segunda a sexta-feira)" },
+    { name: " Secretaria ", schedule: "10h às 16h30 (segunda a sexta-feira)" },
   ],
   secretary: {
-    name: "Caroline Antonio",
-    phone: "3073-8743",
+    name: "Secratia",
+    phone: "3073-8745",
   },
   it: [
-    { name: "Marcos Paulo" },
-    { name: "Adriano Guedes" },
+    { name: "-------" },
+    { name: "-------" },
   ],
 };
